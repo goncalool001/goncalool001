@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Gonçalo Sousa.
-- 🌱 I’m a Data Analyst @ SABSEG
+- 🌱 I’m a Data Analyst @ DREAMMEDIA
 - 📫 How to reach me: goncalooliveirasousa@gmail.com
 
 <!---
